@@ -1,0 +1,23 @@
+print("This is my introduction")
+print("-------------------------------------------------")
+print("Name: Jhansi")
+print("Email: jhansi.sambangi07@gmail.com")
+print("Batch: PFS-HYD-072")
+print("Module: Pyhton")
+print("Timings: 9-11am")
+print("Location: Hyderabad")
+print("*************************************************************")
+print("My Education Background")
+print("College Name: Veeranari Chakali Illamma Women's University")
+print("Qualifications: Post Graduation")
+print("Stream: M.Sc(computer science")
+print("CGPA: 8.8")
+print("#####################################################################")
+print("GitHub: https://github.com/Jhansi-Sambangi07")
+print("LinkedIn: https://www.linkedin.com/in/jhansi-sambangi-627431451/")
+print("**********************************************************************")
+print("Technical Skills")
+print("Python ")
+
+
+      
